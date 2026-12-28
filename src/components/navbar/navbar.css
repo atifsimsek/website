@@ -22,7 +22,7 @@ nav {
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
   border: 2px solid rgba(255, 255, 255, 0.5);
-  box-shadow: 0 1.8em 3.7em rgba(74, 157, 237, 0.15);
+  box-shadow: 0 1.8em 3.7em rgba(68, 101, 159, 0.15);
 }
 
 nav a {
@@ -50,25 +50,25 @@ nav a:hover {
   -webkit-backdrop-filter: blur(15px);
   border-color: var(--color-primary);
   transform: translateY(-3px);
-  box-shadow: 0 8px 20px 0 rgba(52, 152, 219, 0.4);
+  box-shadow: 0 8px 20px 0 rgba(127, 168, 255, 0.4);
 }
 
 [data-theme="light"] nav a:hover {
   background: rgba(255, 255, 255, 0.6);
   border-color: var(--color-primary);
-  box-shadow: 0 8px 20px 0 rgba(74, 157, 237, 0.3);
+  box-shadow: 0 8px 20px 0 rgba(68, 101, 159, 0.3);
 }
 
 nav a.active {
-  background: var(--color-primary) !important;
-  color: var(--color-bg);
-  box-shadow: 0 8px 20px 0 rgba(52, 152, 219, 0.5);
+  background: var(--gradient-primary) !important;
+  color: var(--color-on-primary);
+  box-shadow: 0 8px 20px 0 rgba(127, 168, 255, 0.5);
 }
 
 [data-theme="light"] nav a.active {
-  background: var(--color-primary) !important;
+  background: var(--gradient-primary) !important;
   color: #fff !important;
-  box-shadow: 0 8px 20px 0 rgba(74, 157, 237, 0.4);
+  box-shadow: 0 8px 20px 0 rgba(68, 101, 159, 0.4);
 }
 
 /* ****** MEDİUM DEVİCES ****** */
@@ -102,11 +102,11 @@ nav a.active {
   }
 
   nav a.active:hover {
-    box-shadow: 0 8px 20px 0 rgba(52, 152, 219, 0.5);
+    box-shadow: 0 8px 20px 0 rgba(127, 168, 255, 0.5);
   }
 
   [data-theme="light"] nav a.active:hover {
-    box-shadow: 0 8px 20px 0 rgba(74, 157, 237, 0.4);
+    box-shadow: 0 8px 20px 0 rgba(68, 101, 159, 0.4);
   }
 }
 

@@ -1,5 +1,5 @@
 footer {
-  background: var(--color-primary);
+  background: var(--gradient-primary);
   padding: 3rem 0;
   text-align: center;
   font-size: 0.9rem;
@@ -9,7 +9,7 @@ footer {
 }
 
 footer a {
-  color: var(--color-bg);
+  color: var(--color-on-primary);
 }
 
 .footer-logo {
@@ -45,13 +45,13 @@ footer a {
 
 .footer-socials a:hover {
   background: transparent;
-  color: var(--color-bg);
-  border-color: var(--color-bg);
+  color: var(--color-on-primary);
+  border-color: var(--color-on-primary);
 }
 
 .footer-copyright {
   margin-bottom: 4rem;
-  color: var(--color-bg);
+  color: var(--color-on-primary);
 }
 
 /* ****** SMALL DEVİCES ****** */

@@ -28,7 +28,7 @@
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 2px solid rgba(255, 255, 255, 0.5);
-  box-shadow: 0 1.8em 3.7em rgba(74, 157, 237, 0.12);
+  box-shadow: 0 1.8em 3.7em rgba(68, 101, 159, 0.12);
 }
 
 .theme-toggle-btn:hover {
@@ -37,7 +37,7 @@
 }
 
 [data-theme="light"] .theme-toggle-btn:hover {
-  box-shadow: 0 2.2em 4.5em rgba(74, 157, 237, 0.18);
+  box-shadow: 0 2.2em 4.5em rgba(68, 101, 159, 0.18);
 }
 
 .theme-toggle-btn:active {
@@ -101,7 +101,7 @@
 /* Dark Mode State */
 .theme-toggle-btn.dark::before {
   right: 3px;
-  background: linear-gradient(145deg, #2a2a3e, #1f1f38);
+  background: var(--color-bg-variant);
 }
 
 .theme-toggle-btn.dark .moon-icon {
