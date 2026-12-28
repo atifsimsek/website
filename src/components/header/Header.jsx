@@ -1,6 +1,6 @@
 import "./header.css";
 import CTA from "./CTA";
-import ME from "assets/atifsimsek.png";
+import ME from "assets/atif-simsek.webp";
 import HeaderSocials from "./HeaderSocials";
 import { useTranslation } from "react-i18next";
 
