@@ -1,6 +1,6 @@
 .portfolio-container {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 2.5rem;
   margin: auto;
 }
@@ -9,7 +9,7 @@
   margin-top: 1rem;
   width: 250px;
   justify-self: center;
-  grid-column: 1 / span 3;
+  grid-column: 1 / -1;
   font-size: 1.1rem;
   position: relative;
 }
@@ -21,16 +21,30 @@
 }
 
 
+/* ****** SMALL LAPTOPS ****** */
+
+@media screen and (max-width: 1480px) {
+  .portfolio-container {
+    gap: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 1240px) {
+  .portfolio-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 /* ****** MEDİUM DEVİCES ****** */
 
 @media screen and (max-width: 1024px) {
   .portfolio-container {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.2rem;
   }
 
   .more {
-    grid-column: 1 / span 2;
+    grid-column: 1 / -1;
   }
 }
 
@@ -38,12 +52,12 @@
 
 @media screen and (max-width: 600px) {
   .portfolio-container {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
     width: 90%;
   }
 
   .more {
-    grid-column: 1 / span 1;
+    grid-column: 1 / -1;
   }
 }

@@ -116,6 +116,7 @@ textarea:focus {
 .email-send {
   position: absolute;
   width: 20rem;
+  max-width: calc(100% - 3rem);
   background: var(--glass-bg);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -155,6 +156,16 @@ textarea:focus {
   transform: translateX(0px);
 }
 
+/* ****** SMALL LAPTOPS ****** */
+
+@media screen and (min-width: 1025px) and (max-width: 1400px) {
+  .contact-container {
+    width: var(--container-width-lg);
+    grid-template-columns: 34% 58%;
+    gap: 8%;
+  }
+}
+
 /* ****** MEDİUM DEVİCES ****** */
 
 @media screen and (max-width: 1024px) {
@@ -165,6 +176,12 @@ textarea:focus {
 
   .email-send {
     bottom: 0.5rem;
+  }
+
+  /* iOS zooms the page when a focused field is under 16px */
+  input,
+  textarea {
+    font-size: 1rem;
   }
 }
 

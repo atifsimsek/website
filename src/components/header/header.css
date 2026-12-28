@@ -1,5 +1,7 @@
 header {
   height: 100vh;
+  /* Keeps the photo from covering the next section on short screens */
+  min-height: 45rem;
   padding-top: 7rem;
   margin-top: -4rem;
   position: relative;
@@ -323,5 +325,19 @@ header {
 
   .language-toggle-btn:active {
     transform: scale(0.95);
+  }
+}
+
+/* ****** NARROW PHONES ****** */
+
+@media screen and (max-width: 374px) {
+  .me {
+    width: 18rem;
+    height: 19.6rem;
+    left: calc(50% - 9rem);
+  }
+
+  .me img {
+    height: 21.3rem;
   }
 }
