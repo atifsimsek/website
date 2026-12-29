@@ -20,7 +20,7 @@
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 2px solid rgba(255, 255, 255, 0.5);
-  box-shadow: 0 1.8em 3.7em rgba(68, 101, 159, 0.12);
+  box-shadow: 0 1.8em 3.7em rgba(185, 208, 245, 0.12);
 }
 
 .skill-category:hover {
@@ -36,13 +36,13 @@
 [data-theme="light"] .skill-category:hover {
   background: rgba(255, 255, 255, 0.5);
   border-color: var(--color-primary);
-  box-shadow: 0 2.2em 4.5em rgba(68, 101, 159, 0.2);
+  box-shadow: 0 2.2em 4.5em rgba(185, 208, 245, 0.2);
 }
 
 .skill-category h3 {
   text-align: center;
   margin-bottom: 1.5rem;
-  color: var(--color-primary);
+  color: var(--color-accent);
   font-size: 0.95rem;
 }
 

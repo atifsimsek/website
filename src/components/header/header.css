@@ -39,7 +39,7 @@ header {
   content: "";
   width: 1px;
   height: 2rem;
-  background: var(--color-primary);
+  background: var(--color-accent);
 }
 
 /* ***** ME ***** */
@@ -150,7 +150,7 @@ header {
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 2px solid rgba(255, 255, 255, 0.5);
-  box-shadow: 0 1.8em 3.7em rgba(68, 101, 159, 0.12);
+  box-shadow: 0 1.8em 3.7em rgba(185, 208, 245, 0.12);
 }
 
 .language-toggle-btn:hover {
@@ -159,7 +159,7 @@ header {
 }
 
 [data-theme="light"] .language-toggle-btn:hover {
-  box-shadow: 0 2.2em 4.5em rgba(68, 101, 159, 0.18);
+  box-shadow: 0 2.2em 4.5em rgba(185, 208, 245, 0.18);
 }
 
 .language-toggle-btn:active {
@@ -195,12 +195,12 @@ header {
 
 .tr-icon {
   left: 3px;
-  color: var(--color-primary);
+  color: var(--color-accent);
 }
 
 .en-icon {
   right: 3px;
-  color: var(--color-primary);
+  color: var(--color-accent);
 }
 
 /* Sliding Circle - Tema butonu ile aynı */
@@ -232,7 +232,7 @@ header {
 }
 
 .language-toggle-btn.turkish .en-icon {
-  color: var(--color-primary);
+  color: var(--color-accent);
   font-weight: 600;
   opacity: 0.5;
 }
@@ -250,7 +250,7 @@ header {
 }
 
 .language-toggle-btn.english .tr-icon {
-  color: var(--color-primary);
+  color: var(--color-accent);
   font-weight: 600;
   opacity: 0.5;
 }
@@ -274,13 +274,13 @@ header {
 }
 
 [data-theme="light"] .language-toggle-btn.turkish .tr-icon {
-  color: var(--color-primary);
+  color: var(--color-accent);
   font-weight: 500;
   opacity: 0.85;
 }
 
 [data-theme="light"] .language-toggle-btn.english .en-icon {
-  color: var(--color-primary);
+  color: var(--color-accent);
   font-weight: 500;
   opacity: 0.85;
 }
